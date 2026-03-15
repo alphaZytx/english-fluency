@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Spoken Fluency — Complete Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0f14;
+    --surface: #13161d;
+    --surface2: #1a1e28;
+    --border: #252a38;
+    --accent: #f5c842;
+    --accent2: #4fd1c5;
+    --accent3: #fc8181;
+    --accent4: #b794f4;
+    --text: #e8eaf0;
+    --muted: #7a8099;
+    --tag-bg: #1e2333;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ---- NAV ---- */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(13,15,20,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav::-webkit-scrollbar { display: none; }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--accent);
+    white-space: nowrap;
+    padding: 1rem 1.5rem 1rem 0;
+    border-right: 1px solid var(--border);
+    margin-right: 1rem;
+  }
+  nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    padding: 1.1rem 0.9rem;
+    white-space: nowrap;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--accent); }
+
+  /* ---- HERO ---- */
+  .hero {
+    padding: 5rem 2rem 4rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .hero-tag {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    background: rgba(245,200,66,0.1);
+    border: 1px solid rgba(245,200,66,0.25);
+    border-radius: 4px;
+    padding: 0.3rem 0.7rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.4rem, 6vw, 4.2rem);
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--text);
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero p {
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 560px;
+    line-height: 1.7;
+  }
+
+  /* ---- LAYOUT ---- */
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem 6rem;
+  }
+
+  /* ---- SECTION HEADERS ---- */
+  .section {
+    margin-top: 4rem;
+  }
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 0.4rem;
+  }
+  .section-desc {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 680px;
+  }
+  .accent-line {
+    width: 40px;
+    height: 3px;
+    border-radius: 2px;
+    background: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+
+  /* ---- CARDS ---- */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.2rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.4rem 1.5rem;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .card:hover {
+    border-color: rgba(245,200,66,0.3);
+    transform: translateY(-2px);
+  }
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin-bottom: 0.8rem;
+  }
+  .card-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .card-word {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .card-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    margin-top: 0.3rem;
+  }
+  .card-rule {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 0.9rem;
+    line-height: 1.5;
+  }
+  .example-block {
+    background: var(--surface2);
+    border-left: 3px solid var(--accent2);
+    border-radius: 0 6px 6px 0;
+    padding: 0.6rem 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+  .example-block .ex-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-bottom: 0.2rem;
+  }
+  .example-block .ex-text {
+    font-size: 0.85rem;
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .example-block .ex-text em {
+    color: var(--accent);
+    font-style: normal;
+    font-weight: 600;
+  }
+  .pro-tip {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    background: rgba(79,209,197,0.07);
+    border: 1px solid rgba(79,209,197,0.18);
+    border-radius: 6px;
+    padding: 0.5rem 0.7rem;
+    margin-top: 0.6rem;
+    font-size: 0.78rem;
+    color: var(--accent2);
+    line-height: 1.4;
+  }
+
+  /* ---- TABLE ---- */
+  .table-wrap {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  thead {
+    background: var(--surface2);
+  }
+  th {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.9rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+  .w-em { color: var(--accent); font-weight: 600; font-family: 'Playfair Display', serif; font-size: 1.05rem; }
+  .w-desc { color: var(--muted); font-size: 0.82rem; }
+  .w-ex { font-size: 0.84rem; }
+  .w-ex em { color: var(--accent2); font-style: normal; font-weight: 500; }
+  .badge {
+    display: inline-block;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 0.15rem 0.45rem;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+  .b-modal { background: rgba(245,200,66,0.12); color: var(--accent); }
+  .b-semi { background: rgba(183,148,244,0.12); color: var(--accent4); }
+  .b-aux { background: rgba(79,209,197,0.12); color: var(--accent2); }
+  .b-phrase { background: rgba(252,129,129,0.12); color: var(--accent3); }
+
+  /* ---- CONDITIONAL BLOCKS ---- */
+  .cond-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .cond-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.4rem 1.5rem;
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 1rem;
+    align-items: start;
+    transition: border-color 0.2s;
+  }
+  .cond-card:hover { border-color: rgba(245,200,66,0.3); }
+  .cond-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0.15;
+    color: var(--accent);
+  }
+  .cond-title {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--accent);
+    margin-bottom: 0.3rem;
+  }
+  .cond-formula {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: var(--muted);
+    background: var(--surface2);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 0.7rem;
+  }
+  .cond-examples { display: flex; flex-direction: column; gap: 0.4rem; }
+  .cond-ex {
+    font-size: 0.84rem;
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .cond-ex span { color: var(--accent2); font-weight: 500; }
+  .cond-smooth {
+    font-size: 0.78rem;
+    color: var(--accent4);
+    margin-top: 0.3rem;
+  }
+
+  /* ---- TRAPS ---- */
+  .trap-list { display: grid; gap: 1rem; }
+  .trap-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.2rem 1.4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    transition: border-color 0.2s;
+  }
+  .trap-card:hover { border-color: rgba(252,129,129,0.3); }
+  .trap-wrong { }
+  .trap-right { }
+  .trap-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+  }
+  .trap-label.wrong { color: var(--accent3); }
+  .trap-label.right { color: var(--accent2); }
+  .trap-text {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--text);
+  }
+  .trap-text del { color: var(--accent3); opacity: 0.7; text-decoration: line-through; }
+  .trap-text em { color: var(--accent2); font-style: normal; font-weight: 500; }
+  .trap-context {
+    grid-column: 1 / -1;
+    font-size: 0.78rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 0.7rem;
+    line-height: 1.5;
+  }
+
+  /* ---- HABITS ---- */
+  .habit-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.2rem; }
+  .habit-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.4rem;
+    transition: transform 0.2s;
+  }
+  .habit-card:hover { transform: translateY(-2px); }
+  .habit-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--accent);
+    opacity: 0.3;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+  .habit-title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+  }
+  .habit-desc {
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ---- DRILL SECTION ---- */
+  .drill-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+  }
+  .drill-q {
+    margin-bottom: 1.2rem;
+    padding: 1rem 1.2rem;
+    background: var(--surface2);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent4);
+  }
+  .drill-q-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    margin-bottom: 0.3rem;
+  }
+  .drill-q-text {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--text);
+  }
+  .drill-q-text strong { color: var(--accent4); }
+  .drill-ans {
+    font-size: 0.82rem;
+    color: var(--accent2);
+    margin-top: 0.4rem;
+    display: none;
+  }
+  .drill-ans.show { display: block; }
+  .reveal-btn {
+    cursor: pointer;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    background: none;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    margin-top: 0.6rem;
+    transition: color 0.2s, border-color 0.2s;
+  }
+  .reveal-btn:hover { color: var(--accent4); border-color: var(--accent4); }
+
+  /* ---- FOOTER ---- */
+  footer {
+    text-align: center;
+    padding: 3rem 2rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 4rem;
+  }
+  footer span { color: var(--accent); }
+
+  /* ---- MISC ---- */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0 0;
+  }
+
+  .inline-tip {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+    font-size: 0.8rem;
+    color: var(--accent);
+    background: rgba(245,200,66,0.07);
+    border: 1px solid rgba(245,200,66,0.2);
+    border-radius: 6px;
+    padding: 0.5rem 0.8rem;
+    margin: 0.6rem 0 1rem;
+  }
+
+  @media (max-width: 600px) {
+    .cond-card { grid-template-columns: 1fr; }
+    .cond-num { font-size: 1.5rem; display: inline; margin-right: 0.5rem; }
+    .trap-card { grid-template-columns: 1fr; }
+    .trap-context { grid-column: 1; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">🗣 Fluency</div>
+  <a href="#modals">Modals</a>
+  <a href="#semi">Semi-Modals</a>
+  <a href="#daily">Daily Aux</a>
+  <a href="#professional">Professional</a>
+  <a href="#bebeenbeing">Be/Been/Being</a>
+  <a href="#conditionals">Conditionals</a>
+  <a href="#traps">Traps</a>
+  <a href="#habits">Habits</a>
+  <a href="#drill">Drill</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">SPOKEN ENGLISH — COMPLETE REFERENCE</div>
+  <h1>Stop visiting<br><span>other sources.</span></h1>
+  <p>Every auxiliary verb, conditional, common trap, and fluency habit you need — all in one place. Built for speaking confidence, not just grammar tests.</p>
+</div>
+
+<main>
+
+  <!-- ============================
+       PART 1: CORE MODALS
+  ============================= -->
+  <section class="section" id="modals">
+    <div class="section-label">Part 01</div>
+    <div class="section-title">The Big Three Modals</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These change the "mood" or intent of a sentence. Master the present form first, then the past.</p>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(245,200,66,0.1)">💡</div>
+          <div>
+            <div class="card-word">Could</div>
+            <div class="card-badge" style="background:rgba(245,200,66,0.1);color:var(--accent)">Possibility / Ability</div>
+          </div>
+        </div>
+        <div class="card-rule">Describes something that is possible OR that someone has the ability to do.</div>
+        <div class="example-block">
+          <div class="ex-label">PRESENT</div>
+          <div class="ex-text">"We <em>could</em> go to the park." — It's an option.</div>
+        </div>
+        <div class="example-block" style="border-color:var(--accent3)">
+          <div class="ex-label">PAST — "Coulda"</div>
+          <div class="ex-text">"I <em>could have</em> bought that car." — I had the chance but didn't.</div>
+        </div>
+        <div class="pro-tip">🎙 In fast speech: "coulda" = "could have". Practice: <em>"I coulda done that."</em></div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(183,148,244,0.1)">🔮</div>
+          <div>
+            <div class="card-word">Would</div>
+            <div class="card-badge" style="background:rgba(183,148,244,0.1);color:var(--accent4)">Imagination / Result</div>
+          </div>
+        </div>
+        <div class="card-rule">Used for hypothetical situations, polite requests, and imagining a different outcome.</div>
+        <div class="example-block">
+          <div class="ex-label">PRESENT</div>
+          <div class="ex-text">"I <em>would</em> go if I had time." — Hypothetical.</div>
+        </div>
+        <div class="example-block" style="border-color:var(--accent3)">
+          <div class="ex-label">PAST — "Woulda"</div>
+          <div class="ex-text">"I <em>would have</em> arrived earlier." — Different past imagined.</div>
+        </div>
+        <div class="pro-tip">🎙 Polite requests: "Would you mind...?" sounds more refined than "Can you...?"</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(79,209,197,0.1)">✅</div>
+          <div>
+            <div class="card-word">Should</div>
+            <div class="card-badge" style="background:rgba(79,209,197,0.1);color:var(--accent2)">Advice / Duty</div>
+          </div>
+        </div>
+        <div class="card-rule">Gives advice, expresses obligation, or talks about what is the right/expected thing.</div>
+        <div class="example-block">
+          <div class="ex-label">PRESENT</div>
+          <div class="ex-text">"You <em>should</em> call him." — It's the right thing to do.</div>
+        </div>
+        <div class="example-block" style="border-color:var(--accent3)">
+          <div class="ex-label">PAST — "Shoulda"</div>
+          <div class="ex-text">"I <em>should have</em> studied harder." — Mistake / regret.</div>
+        </div>
+        <div class="pro-tip">🎙 Negative past: "Shouldn't have" = "shouldna". NOT "should haven't".</div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 2: SEMI-MODALS
+  ============================= -->
+  <section class="section" id="semi">
+    <div class="section-label">Part 02</div>
+    <div class="section-title">Semi-Modals (Must, Might, May, Shall, Need, Dare, Ought to)</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These behave like modals but have slightly different grammar rules. Extremely common in both daily and professional speech.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>WORD</th>
+            <th>CORE MEANING</th>
+            <th>DAILY EXAMPLE</th>
+            <th>PRO EXAMPLE</th>
+            <th>TYPE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="w-em">Must</span></td>
+            <td><span class="w-desc">Strong obligation / Logical deduction</span></td>
+            <td class="w-ex">"You <em>must</em> wear a seatbelt."</td>
+            <td class="w-ex">"All invoices <em>must</em> be submitted by Friday."</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Must have</span></td>
+            <td><span class="w-desc">Past deduction (almost certain)</span></td>
+            <td class="w-ex">"He <em>must have</em> left already."</td>
+            <td class="w-ex">"The data <em>must have</em> been corrupted."</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Might</span></td>
+            <td><span class="w-desc">Weak possibility (50/50 or less)</span></td>
+            <td class="w-ex">"I <em>might</em> come to the party."</td>
+            <td class="w-ex">"This approach <em>might</em> work better."</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Might have</span></td>
+            <td><span class="w-desc">Past possibility (not certain)</span></td>
+            <td class="w-ex">"She <em>might have</em> missed the bus."</td>
+            <td class="w-ex">"The issue <em>might have</em> been caused by the update."</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">May</span></td>
+            <td><span class="w-desc">Formal possibility / Permission</span></td>
+            <td class="w-ex">"You <em>may</em> leave now."</td>
+            <td class="w-ex">"Prices <em>may</em> vary depending on the contract."</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Shall</span></td>
+            <td><span class="w-desc">Formal offer / Future (British English)</span></td>
+            <td class="w-ex">"<em>Shall</em> we go?"</td>
+            <td class="w-ex">"<em>Shall</em> I schedule a follow-up call?"</td>
+            <td><span class="badge b-modal">MODAL</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Ought to</span></td>
+            <td><span class="w-desc">Moral duty / Expectation (softer than must)</span></td>
+            <td class="w-ex">"You <em>ought to</em> apologize."</td>
+            <td class="w-ex">"The report <em>ought to</em> reflect the correct figures."</td>
+            <td><span class="badge b-semi">SEMI</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Need to</span></td>
+            <td><span class="w-desc">Necessity (more personal than must)</span></td>
+            <td class="w-ex">"I <em>need to</em> call my mom."</td>
+            <td class="w-ex">"We <em>need to</em> finalize the scope."</td>
+            <td><span class="badge b-semi">SEMI</span></td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Dare</span></td>
+            <td><span class="w-desc">Challenge / Courage (rare but powerful)</span></td>
+            <td class="w-ex">"<em>Don't you dare</em> do that again."</td>
+            <td class="w-ex">"I <em>dare</em> say the results speak for themselves."</td>
+            <td><span class="badge b-semi">SEMI</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 3: DAILY AUXILIARIES
+  ============================= -->
+  <section class="section" id="daily">
+    <div class="section-label">Part 03</div>
+    <div class="section-title">Daily-Use Auxiliary Verbs (Do, Have, Be)</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These are the "helper" verbs that form tenses, questions, and negatives. You use these every single sentence — master them cold.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>AUX VERB</th>
+            <th>FUNCTION</th>
+            <th>POSITIVE</th>
+            <th>NEGATIVE</th>
+            <th>QUESTION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="w-em">Am / Is / Are</span></td>
+            <td><span class="w-desc">Present continuous — ongoing action</span></td>
+            <td class="w-ex">"I <em>am working</em>."</td>
+            <td class="w-ex">"She <em>isn't coming</em>."</td>
+            <td class="w-ex">"<em>Are</em> you listening?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Was / Were</span></td>
+            <td><span class="w-desc">Past continuous — ongoing past action</span></td>
+            <td class="w-ex">"He <em>was sleeping</em>."</td>
+            <td class="w-ex">"They <em>weren't paying</em> attention."</td>
+            <td class="w-ex">"<em>Were</em> you waiting long?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Have / Has</span></td>
+            <td><span class="w-desc">Present perfect — past with present relevance</span></td>
+            <td class="w-ex">"I <em>have finished</em>."</td>
+            <td class="w-ex">"He <em>hasn't replied</em> yet."</td>
+            <td class="w-ex">"<em>Have</em> you eaten?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Had</span></td>
+            <td><span class="w-desc">Past perfect — earlier past event</span></td>
+            <td class="w-ex">"I <em>had already left</em>."</td>
+            <td class="w-ex">"She <em>hadn't told</em> me."</td>
+            <td class="w-ex">"<em>Had</em> you met before?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Do / Does</span></td>
+            <td><span class="w-desc">Present simple — habits, facts, questions</span></td>
+            <td class="w-ex">"I <em>do</em> understand."</td>
+            <td class="w-ex">"She <em>doesn't</em> know."</td>
+            <td class="w-ex">"<em>Do</em> you agree?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Did</span></td>
+            <td><span class="w-desc">Past simple — completed action</span></td>
+            <td class="w-ex">"I <em>did</em> call him."</td>
+            <td class="w-ex">"I <em>didn't</em> know."</td>
+            <td class="w-ex">"<em>Did</em> she come?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Will</span></td>
+            <td><span class="w-desc">Future simple — decisions, promises</span></td>
+            <td class="w-ex">"I <em>will</em> help."</td>
+            <td class="w-ex">"I <em>won't</em> forget."</td>
+            <td class="w-ex">"<em>Will</em> you join?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Would</span></td>
+            <td><span class="w-desc">Polite request / Habitual past</span></td>
+            <td class="w-ex">"I <em>would</em> like tea."</td>
+            <td class="w-ex">"I <em>wouldn't</em> do that."</td>
+            <td class="w-ex">"<em>Would</em> you help me?"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="inline-tip">💡 Fluency Hack — Contractions: "I am" → "I'm", "He has" → "He's", "I will" → "I'll". Native speakers almost always use contractions in speech.</div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 4: PROFESSIONAL AUX
+  ============================= -->
+  <section class="section" id="professional">
+    <div class="section-label">Part 04</div>
+    <div class="section-title">Professional & Workplace Auxiliaries</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These are the phrases that make you sound polished in meetings, emails, and interviews. The difference between "can you do this?" and "would you be able to look into this?" is huge.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>PHRASE</th>
+            <th>USE CASE</th>
+            <th>INFORMAL VERSION</th>
+            <th>PROFESSIONAL VERSION</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="w-em">Would you be able to</span></td>
+            <td><span class="w-desc">Polite request</span></td>
+            <td class="w-ex">"Can you send the file?"</td>
+            <td class="w-ex">"<em>Would you be able to</em> send the file by EOD?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Could you please</span></td>
+            <td><span class="w-desc">Formal request</span></td>
+            <td class="w-ex">"Send me the report."</td>
+            <td class="w-ex">"<em>Could you please</em> share the updated report?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">I would like to</span></td>
+            <td><span class="w-desc">Express desire formally</span></td>
+            <td class="w-ex">"I want to discuss..."</td>
+            <td class="w-ex">"<em>I would like to</em> discuss the timeline."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Should we / Shall we</span></td>
+            <td><span class="w-desc">Suggest group action</span></td>
+            <td class="w-ex">"Let's move on."</td>
+            <td class="w-ex">"<em>Shall we</em> move to the next agenda point?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">I will make sure</span></td>
+            <td><span class="w-desc">Commitment / Ownership</span></td>
+            <td class="w-ex">"I'll do it."</td>
+            <td class="w-ex">"<em>I will make sure</em> this is resolved before the deadline."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">We might want to</span></td>
+            <td><span class="w-desc">Soft suggestion</span></td>
+            <td class="w-ex">"We should change this."</td>
+            <td class="w-ex">"<em>We might want to</em> reconsider the approach here."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">I was wondering if</span></td>
+            <td><span class="w-desc">Very polite inquiry</span></td>
+            <td class="w-ex">"Can I ask you something?"</td>
+            <td class="w-ex">"<em>I was wondering if</em> you could clarify this point."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">It would be great if</span></td>
+            <td><span class="w-desc">Gentle request / expectation</span></td>
+            <td class="w-ex">"Do this by tomorrow."</td>
+            <td class="w-ex">"<em>It would be great if</em> we could align on this today."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">I'm afraid I can't</span></td>
+            <td><span class="w-desc">Polite refusal</span></td>
+            <td class="w-ex">"I can't do that."</td>
+            <td class="w-ex">"<em>I'm afraid I can't</em> commit to that timeline right now."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">I'd be happy to</span></td>
+            <td><span class="w-desc">Willing / Eager agreement</span></td>
+            <td class="w-ex">"Sure, I'll do it."</td>
+            <td class="w-ex">"<em>I'd be happy to</em> walk you through the process."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">This needs to be</span></td>
+            <td><span class="w-desc">Task assignment (passive, neutral)</span></td>
+            <td class="w-ex">"Fix this."</td>
+            <td class="w-ex">"<em>This needs to be</em> addressed before we deploy."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">We are looking to</span></td>
+            <td><span class="w-desc">Stating objective / interest</span></td>
+            <td class="w-ex">"We want to expand."</td>
+            <td class="w-ex">"<em>We are looking to</em> expand into the APAC market."</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 5: BE/BEEN/BEING
+  ============================= -->
+  <section class="section" id="bebeenbeing">
+    <div class="section-label">Part 05</div>
+    <div class="section-title">Be, Been, Being — The Tricky Three</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These look similar but serve completely different purposes. Get these right and a huge chunk of English errors disappear.</p>
+
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(245,200,66,0.1)">🎯</div>
+          <div>
+            <div class="card-word">Be</div>
+            <div class="card-badge" style="background:rgba(245,200,66,0.1);color:var(--accent)">The Goal / Result</div>
+          </div>
+        </div>
+        <div class="card-rule">Use after: <strong>will, can, should, must, to</strong>. It points toward a future state or result.</div>
+        <div class="example-block">
+          <div class="ex-text">"I'll <em>be</em> ready in 5 minutes."</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"You must <em>be</em> joking."</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"She wants to <em>be</em> a doctor."</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"This should <em>be</em> easy."</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(252,129,129,0.1)">🎭</div>
+          <div>
+            <div class="card-word">Being</div>
+            <div class="card-badge" style="background:rgba(252,129,129,0.1);color:var(--accent3)">The Performance / Process</div>
+          </div>
+        </div>
+        <div class="card-rule">Use after: <strong>am, is, are, was, were</strong>. Describes behavior right now OR a process happening.</div>
+        <div class="example-block">
+          <div class="ex-text">"You're <em>being</em> rude." — acting that way now.</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"The car is <em>being</em> fixed." — process happening.</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"Stop <em>being</em> so dramatic!"</div>
+        </div>
+        <div class="pro-tip">⚠️ "I am being late" ❌ → "I'm running late" ✅ — Don't use 'being' for states.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon" style="background:rgba(79,209,197,0.1)">⏳</div>
+          <div>
+            <div class="card-word">Been</div>
+            <div class="card-badge" style="background:rgba(79,209,197,0.1);color:var(--accent2)">The Journey / History</div>
+          </div>
+        </div>
+        <div class="card-rule">Use after: <strong>have, has, had</strong>. Your "time machine" — connects past to now.</div>
+        <div class="example-block">
+          <div class="ex-text">"I've <em>been</em> busy all day."</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"Has she <em>been</em> to London?"</div>
+        </div>
+        <div class="example-block">
+          <div class="ex-text">"He had <em>been</em> waiting for hours."</div>
+        </div>
+        <div class="pro-tip">🎙 In fast speech, "been" sounds like "bin" — "I've <em>bin</em> working all week."</div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 6: CONDITIONALS
+  ============================= -->
+  <section class="section" id="conditionals">
+    <div class="section-label">Part 06</div>
+    <div class="section-title">The 4 "If" Conditionals</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">Conditionals set the rules of your situation. Master the formula first, then the smooth spoken version.</p>
+
+    <div class="cond-grid">
+
+      <div class="cond-card">
+        <div class="cond-num">0</div>
+        <div>
+          <div class="cond-title">Zero Conditional — Universal Truth</div>
+          <div class="cond-formula">If + Present Simple → Present Simple</div>
+          <div class="cond-examples">
+            <div class="cond-ex">"If you heat water, it <span>boils</span>."</div>
+            <div class="cond-ex">"If I miss breakfast, I <span>get</span> headaches."</div>
+            <div class="cond-smooth">💡 Use for scientific facts, rules, habits that ALWAYS happen.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cond-card">
+        <div class="cond-num">1</div>
+        <div>
+          <div class="cond-title">First Conditional — Likely Future</div>
+          <div class="cond-formula">If + Present Simple → Will + Base Verb</div>
+          <div class="cond-examples">
+            <div class="cond-ex">"If it rains, I <span>will stay</span> home."</div>
+            <div class="cond-ex">"If you study, you <span>will pass</span>."</div>
+            <div class="cond-smooth">🗣 Smoother spoken: "If it rains, <span>I'll</span> stay home."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cond-card">
+        <div class="cond-num">2</div>
+        <div>
+          <div class="cond-title">Second Conditional — The Dream / Unlikely</div>
+          <div class="cond-formula">If + Past Simple → Would + Base Verb</div>
+          <div class="cond-examples">
+            <div class="cond-ex">"If I won the lottery, I <span>would travel</span> the world."</div>
+            <div class="cond-ex">"If I were you, I <span>would apologize</span>."</div>
+            <div class="cond-smooth">🗣 Smoother spoken: "If I won the lottery, <span>I'd</span> travel."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cond-card">
+        <div class="cond-num">3</div>
+        <div>
+          <div class="cond-title">Third Conditional — The Regret (Past Regret)</div>
+          <div class="cond-formula">If + Had + Past Participle → Would have + Past Participle</div>
+          <div class="cond-examples">
+            <div class="cond-ex">"If I had seen the sign, I <span>would have stopped</span>."</div>
+            <div class="cond-ex">"If she had called, I <span>would have waited</span>."</div>
+            <div class="cond-smooth">🗣 Smoother spoken: "If <span>I'd</span> seen the sign, I <span>woulda</span> stopped."</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="inline-tip" style="margin-top:1.5rem">⏸ Fluency Hack — "Pause and Push": Pause slightly at the comma, then stress the modal in the second half. It sounds natural and native.</div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 7: PHRASAL AUXILIARIES
+  ============================= -->
+  <section class="section" id="phrasal">
+    <div class="section-label">Part 07</div>
+    <div class="section-title">Phrasal Auxiliaries & Common Spoken Patterns</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These multi-word expressions are used every day in conversation. They're not single verbs — but they function like one.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>PHRASE</th>
+            <th>MEANING</th>
+            <th>EXAMPLE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="w-em">Used to</span></td>
+            <td><span class="w-desc">Past habit that no longer happens</span></td>
+            <td class="w-ex">"I <em>used to</em> play cricket every day." (But I don't now)</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Be used to</span></td>
+            <td><span class="w-desc">Accustomed to something</span></td>
+            <td class="w-ex">"I <em>am used to</em> waking up early."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Get used to</span></td>
+            <td><span class="w-desc">Process of becoming accustomed</span></td>
+            <td class="w-ex">"I'm <em>getting used to</em> the new schedule."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Have to / Has to</span></td>
+            <td><span class="w-desc">External obligation (someone else's rule)</span></td>
+            <td class="w-ex">"I <em>have to</em> submit this by 5 PM." (boss's rule)</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Had to</span></td>
+            <td><span class="w-desc">Past obligation</span></td>
+            <td class="w-ex">"She <em>had to</em> cancel the meeting."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Be going to</span></td>
+            <td><span class="w-desc">Planned future / Evidence-based prediction</span></td>
+            <td class="w-ex">"I <em>am going to</em> apply for that role." / "It's <em>going to</em> rain."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Be able to</span></td>
+            <td><span class="w-desc">Ability (substitute for can in tenses where can doesn't work)</span></td>
+            <td class="w-ex">"I <em>was able to</em> fix it." (NOT: I could fixed it)</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Be supposed to</span></td>
+            <td><span class="w-desc">Expected to do (but maybe didn't)</span></td>
+            <td class="w-ex">"You <em>were supposed to</em> inform me."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Be about to</span></td>
+            <td><span class="w-desc">Immediate future — just about to happen</span></td>
+            <td class="w-ex">"I <em>am about to</em> leave. Give me 2 minutes."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Happen to</span></td>
+            <td><span class="w-desc">By chance / Coincidence</span></td>
+            <td class="w-ex">"Do you <em>happen to</em> know his number?"</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">Keep + -ing</span></td>
+            <td><span class="w-desc">Continuing / Repetitive action</span></td>
+            <td class="w-ex">"She <em>keeps interrupting</em> me."</td>
+          </tr>
+          <tr>
+            <td><span class="w-em">End up + -ing</span></td>
+            <td><span class="w-desc">Unexpected final result</span></td>
+            <td class="w-ex">"We <em>ended up staying</em> till midnight."</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 8: TRAPS
+  ============================= -->
+  <section class="section" id="traps">
+    <div class="section-label">Part 08</div>
+    <div class="section-title">Common Speaking Traps</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">These errors are extremely common among Indian English speakers. Fixing these will make you sound instantly more fluent.</p>
+
+    <div class="trap-list">
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"It <del>was happened</del> suddenly."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"It <em>happened</em> suddenly."</div>
+        </div>
+        <div class="trap-context">Intransitive verbs like happen, occur, arrive don't take "was/were". They just use past tense directly.</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"You <del>should haven't</del> done that."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"You <em>shouldn't have</em> done that."</div>
+        </div>
+        <div class="trap-context">The negative goes on the modal (shouldn't), not on "have". Same for: "couldn't have", "wouldn't have".</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"If I <del>would have known</del>, I'd have told you."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"If I <em>had known</em>, I'd have told you."</div>
+        </div>
+        <div class="trap-context">In 3rd conditional "if" clauses, use "had + past participle". Never "would have" in the if-part.</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"I <del>am being late</del> today."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"I <em>am running late</em> today."</div>
+        </div>
+        <div class="trap-context">"Being" describes active behavior or processes, not states. "Late" is a state, not a behavior you're performing.</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"I <del>am knowing</del> the answer."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"I <em>know</em> the answer."</div>
+        </div>
+        <div class="trap-context">Stative verbs (know, understand, believe, remember, love, hate) don't use continuous forms. Never say "am knowing / am understanding".</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"<del>Since</del> I reached home, I called him."</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"<em>After / When</em> I reached home, I called him."</div>
+        </div>
+        <div class="trap-context">"Since" is for time duration from a past point to now ("since Monday"). For sequence of events, use "after" or "when".</div>
+      </div>
+
+      <div class="trap-card">
+        <div class="trap-wrong">
+          <div class="trap-label wrong">❌ WRONG</div>
+          <div class="trap-text">"Can you <del>revert back</del> on this?"</div>
+        </div>
+        <div class="trap-right">
+          <div class="trap-label right">✅ RIGHT</div>
+          <div class="trap-text">"Can you <em>get back to me</em> on this?"</div>
+        </div>
+        <div class="trap-context">"Revert back" is redundant (revert already means going back). Also, "revert" in Indian English has evolved to mean "reply", but native speakers don't use it that way.</div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 9: DAILY HABITS
+  ============================= -->
+  <section class="section" id="habits">
+    <div class="section-label">Part 09</div>
+    <div class="section-title">Daily Habits for Fluency</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">Grammar alone doesn't build fluency. These 6 habits build the muscle memory so rules become automatic when you speak.</p>
+
+    <div class="habit-list">
+      <div class="habit-card">
+        <div class="habit-num">01</div>
+        <div class="habit-title">🎧 Shadowing</div>
+        <div class="habit-desc">Listen to a short native speaker clip (5–10 sec). Pause. Repeat matching their exact speed, rhythm, and stress — not just words. YouTube, podcasts, Ted Talks work great.</div>
+      </div>
+      <div class="habit-card">
+        <div class="habit-num">02</div>
+        <div class="habit-title">🗣 Think Aloud (5 min/day)</div>
+        <div class="habit-desc">Narrate what you're doing in English. "I'm making tea. If I don't hurry, I'll be late. I should have woken up earlier." This forces real-time grammar use.</div>
+      </div>
+      <div class="habit-card">
+        <div class="habit-num">03</div>
+        <div class="habit-title">📱 Record Yourself</div>
+        <div class="habit-desc">Read these examples aloud into your phone's voice memo. Listen back. You'll immediately hear where you slow down, where pronunciation breaks, and where you sound robotic.</div>
+      </div>
+      <div class="habit-card">
+        <div class="habit-num">04</div>
+        <div class="habit-title">📺 Watch with Subtitles</div>
+        <div class="habit-desc">Watch English content (shows, interviews) with English subtitles (not Hindi). Notice how spoken contractions differ from written subtitles. Pause and repeat key sentences.</div>
+      </div>
+      <div class="habit-card">
+        <div class="habit-num">05</div>
+        <div class="habit-title">✍️ One Sentence Corrections</div>
+        <div class="habit-desc">Every time you catch yourself making a common mistake, write the correct version 5 times. This builds correction muscle memory much faster than reading rules.</div>
+      </div>
+      <div class="habit-card">
+        <div class="habit-num">06</div>
+        <div class="habit-title">🤝 Deliberate Professional Practice</div>
+        <div class="habit-desc">In your next meeting or call, consciously use one phrase from the Professional Auxiliaries section. "I'd be happy to..." or "Would you be able to...". One new phrase per day.</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============================
+       PART 10: DRILL
+  ============================= -->
+  <section class="section" id="drill">
+    <div class="section-label">Part 10</div>
+    <div class="section-title">Speaking Drill — Fill in the Blank</div>
+    <div class="accent-line"></div>
+    <p class="section-desc">Say the answer aloud before revealing it. That's the whole point.</p>
+
+    <div class="drill-box">
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 01</div>
+        <div class="drill-q-text">If I _____ (study) harder last year, I _____ (pass) the exam. <strong>[3rd Conditional]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "If I <em>had studied</em> harder last year, I <em>would have passed</em> the exam." (Spoken: "If I'd studied… I woulda passed.")</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 02</div>
+        <div class="drill-q-text">I _____ waiting for the bus for 30 minutes. <strong>[Present Perfect — use "been"]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "I <em>have been</em> waiting for the bus for 30 minutes." (Spoken fast: "I've bin waiting…")</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 03</div>
+        <div class="drill-q-text">You _____ told me about the meeting! I completely missed it. <strong>[Past regret — negative]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "You <em>should have told</em> me about the meeting!" (Spoken: "You shoulda told me…")</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 04</div>
+        <div class="drill-q-text">Stop _____ (be) so negative. You _____ (can) do this! <strong>[Being / Modal]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "Stop <em>being</em> so negative. You <em>can</em> do this!"</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 05</div>
+        <div class="drill-q-text">Transform to professional: "I want to discuss the project timeline." <strong>[Use: "I would like to"]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "<em>I would like to</em> discuss the project timeline." (Even smoother: "I'd like to discuss the project timeline.")</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 06</div>
+        <div class="drill-q-text">If water _____ (reach) 100°C, it _____ (boil). <strong>[Zero Conditional — scientific fact]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "If water <em>reaches</em> 100°C, it <em>boils</em>."</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 07</div>
+        <div class="drill-q-text">I _____ wake up at 5 AM when I was in school, but now I wake up at 8. <strong>[Past habit]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "I <em>used to</em> wake up at 5 AM when I was in school."</div>
+      </div>
+
+      <div class="drill-q">
+        <div class="drill-q-num">Q 08</div>
+        <div class="drill-q-text">The server _____ (fix) right now, please be patient. <strong>[Passive — being]</strong></div>
+        <button class="reveal-btn" onclick="toggleAns(this)">REVEAL ANSWER</button>
+        <div class="drill-ans">✅ "The server <em>is being fixed</em> right now, please be patient."</div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Built for <span>Alpha</span> — Your complete English spoken fluency reference. No other source needed. 🗣
+</footer>
+
+<script>
+function toggleAns(btn) {
+  const ans = btn.nextElementSibling;
+  if (ans.classList.contains('show')) {
+    ans.classList.remove('show');
+    btn.textContent = 'REVEAL ANSWER';
+  } else {
+    ans.classList.add('show');
+    btn.textContent = 'HIDE ANSWER';
+  }
+}
+</script>
+
+</body>
+</html>
